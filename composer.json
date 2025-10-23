@@ -1,8 +1,29 @@
 {
     "name": "learnfullabs/ginsynth",
     "type": "drupal-custom-theme",
-    "description": "Gin subtheme with Bootstrap 5 integration",
+    "description": "Gin subtheme with Bootstrap 5 integration to build a gin-infuzed front-end experiences",
+    "license": "GPL-2.0-or-later",
+    "homepage": "https://github.com/learnfullabs/ginsynth",
+    "support": {
+        "issues": "https://github.com/learnfullabs/ginsynth/issues",
+        "source": "https://github.com/learnfullabs/ginsynth"
+    },
+    "authors": [
+        {
+            "name": "Learnful Labs",
+            "homepage": "https://learnful.io"
+        }
+    ],
+    "keywords": [
+        "drupal",
+        "theme",
+        "gin",
+        "bootstrap",
+        "admin"
+    ],
     "require": {
+        "php": ">=8.1",
+        "drupal/core": "^10.0",
         "drupal/gin": "^4.1"
     }
 }
