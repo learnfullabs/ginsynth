@@ -1,0 +1,8 @@
+{
+    "name": "learnfullabs/ginsynth",
+    "type": "drupal-custom-theme",
+    "description": "Gin subtheme with Bootstrap 5 integration",
+    "require": {
+        "drupal/gin": "^4.1"
+    }
+}
