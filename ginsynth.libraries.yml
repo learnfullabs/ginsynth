@@ -1,0 +1,16 @@
+global-styling:
+  css:
+    theme:
+      css/style.css: {}
+
+global-scripts:
+  js:
+    js/script.js: {}
+  dependencies:
+    - core/drupal
+
+# Optional: put overrides (CSS variables etc.) separate for clarity.
+overrides:
+  css:
+    theme:
+      css/overrides.css: {}

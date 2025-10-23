@@ -1,0 +1,21 @@
+<section class="hero-dark d-flex align-items-center min-vh-60 py-5">
+  <div class="container text-center text-light">
+    <!-- <h1 class="display-5 fw-semibold mb-4">Search Our Library</h1> -->
+
+    <!-- Simple Search Bar -->
+    <form class="mx-auto search-shell col-6 m-auto" role="search" aria-label="Site search" onsubmit="event.preventDefault(); showDisableModal();">
+      <div class="input-group input-group-lg search-bar rounded-4 shadow-lg">
+        <input
+          type="search"
+          class="form-control bg-transparent text-light border-0"
+          placeholder='Try "Grade 10 photosynthesis"'
+          aria-label="Search"
+          onkeydown="if(event.key === 'Enter') { event.preventDefault(); showDisableModal(); }"
+        />
+        <button class="btn btn-primary rounded-end-4 d-flex align-items-center justify-content-center" type="button" onclick="showDisableModal()">
+          <i data-lucide="search"></i>
+        </button>
+      </div>
+    </form>
+  </div>
+</section>

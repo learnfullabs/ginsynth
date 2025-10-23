@@ -1,0 +1,64 @@
+// Import custom Bootstrap variable overrides (must be before Bootstrap import)
+@import "variables";
+
+// Import Bootstrap 5
+@import "../node_modules/bootstrap/scss/bootstrap";
+@import "layout";
+@import "quiz";
+@import "typography";
+@import "goal-badges";
+@import "modal";
+@import "offcanvas";
+
+
+// Custom theme styles
+// Add your custom styles below to override Bootstrap defaults
+
+// Gin theme compatibility adjustments
+.view-content.gin-layer-wrapper {
+  // Ensure Bootstrap components work well with Gin's layout
+  background: unset;
+  border: unset;
+  box-shadow: unset;
+  border-radius: unset;
+  padding: unset;
+}
+
+.view .card {
+    background: var(--gin-bg-layer);
+    border: 1px solid var(--gin-border-color-layer);
+    box-shadow: var(--gin-shadow-l1);
+    border-radius: var(--gin-border-l);
+}
+
+.card-title a {
+    color: var(--gin-color-title);
+    text-decoration: none;
+}
+
+// Lucide icon styling
+[data-lucide] {
+    width: 1em;
+    height: 1em;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+// Icon sizing utilities
+.icon-sm {
+    width: 0.875em;
+    height: 0.875em;
+}
+
+.icon-lg {
+    width: 1.25em;
+    height: 1.25em;
+}
+
+.icon-xl {
+    width: 1.5em;
+    height: 1.5em;
+}
+
+
+// Additional Bootstrap variable overrides can be added to _variables.scss

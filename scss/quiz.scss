@@ -1,0 +1,29 @@
+#render {
+    .card {
+        background: var(--gin-bg-layer);
+        border: 1px solid var(--gin-border-color-layer);
+        box-shadow: var(--gin-shadow-l1);
+        border-radius: var(--gin-border-l);
+
+        &.quiz-question-card {
+         
+            
+        }
+    }
+    .list-group {
+        --bs-list-group-bg: var(--gin-bg-layer);
+        
+        .list-group-item-action:not(.active):hover,
+        .list-group-item-action:not(.active):focus {
+            background-color: var(--gin-bg-input);
+            border-color: var(--gin-border-color-input);
+        }
+        
+        // Override the selected state styling
+        .list-group-item.bg-primary-subtle {
+            background-color: var(--gin-bg-info) !important;
+            border-color: var(--gin-border-color-info);
+        }
+    }
+
+}

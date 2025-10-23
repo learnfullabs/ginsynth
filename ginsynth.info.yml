@@ -1,0 +1,23 @@
+name: 'Gin Subtheme'
+type: theme
+description: 'Custom admin subtheme based on Gin.'
+package: 'Custom'
+base theme: gin
+core_version_requirement: ^10 || ^11
+
+# Load your libraries.
+libraries:
+  - ginsynth/global-styling
+  - ginsynth/global-scripts
+
+# Optionally extend/override Gin’s libraries.
+libraries-extend:
+  gin/global-styling:
+    - ginsynth/overrides
+
+# Regions (admin themes don’t use many, but harmless).
+regions:
+  navbar: Navbar
+  header: Header
+  content: Content
+  footer: Footer

@@ -1,0 +1,9 @@
+// Override Bootstrap's offcanvas CSS custom properties
+.offcanvas {
+  --bs-offcanvas-bg: var(--gin-bg-layer);
+}
+
+// Alternative: Override at root level for all offcanvas instances
+:root {
+  --bs-offcanvas-bg: var(--gin-bg-layer);
+}

@@ -1,0 +1,97 @@
+// 1. Refactored map to include both light and dark mode colors
+$goal-colors: (
+    "Remember": (
+        light: (
+            text: #1d6844,
+            bg: #26a76930
+        ),
+        dark: (
+            text: #7EDFAD, // Light Green for dark mode
+            bg: #3A6F5660  // Translucent Darker Green for dark mode
+        )
+    ),
+    "Understand": (
+        light: (
+            text: #457d19,
+            bg: #8dc15c30
+        ),
+        dark: (
+            text: #B7E580, // Light Lime Green for dark mode
+            bg: #607C4460  // Translucent Darker Lime for dark mode
+        )
+    ),
+    "Apply": (
+        light: (
+            text: #19637d,
+            bg: #5c8bc130
+        ),
+        dark: (
+            text: #80CDEA, // Light Blue for dark mode
+            bg: #446E8260  // Translucent Darker Blue for dark mode
+        )
+    ),
+    "Analyze": (
+        light: (
+            text: #7d1945,
+            bg: #c15c8c30
+        ),
+        dark: (
+            text: #E580B7, // Light Magenta for dark mode
+            bg: #7C446E60  // Translucent Darker Magenta for dark mode
+        )
+    ),
+    "Evaluate": (
+        light: (
+            text: #7d4519,
+            bg: #c18c5c30
+        ),
+        dark: (
+            text: #E5B780, // Light Orange/Brown for dark mode
+            bg: #7C604460  // Translucent Darker Orange/Brown for dark mode
+        )
+    ),
+    "Create": (
+        light: (
+            text: #6e197d,
+            bg: #aa5cc130
+        ),
+        dark: (
+            text: #DD80E5, // Light Purple for dark mode
+            bg: #77447C60  // Translucent Darker Purple for dark mode
+        )
+    )
+);
+
+// 2. Mixin to apply badge styles based on mode (light/dark)
+@mixin apply-goal-badge-colors($mode) {
+    @each $goal-name, $colors in $goal-colors {
+        &[data-goal="#{$goal-name}"] {
+            // Get the specific color map for the given mode (light or dark)
+            $mode-colors: map-get($colors, $mode);
+
+            color: map-get($mode-colors, text);
+            background-color: map-get($mode-colors, bg);
+        }
+    }
+}
+
+// 3. Apply the styles
+span.badge {
+    &.goal-badge {
+        // Default (light mode) colors
+        @include apply-goal-badge-colors(light);
+    }
+    &.subject-badge {
+        background: var(--gin-color-primary-light);
+        color: var(--gin-color-primary-active);
+    }
+}
+
+// Dark mode specific styles
+html.gin--dark-mode {
+    span.badge {
+        &.goal-badge {
+            @include apply-goal-badge-colors(dark);
+        }
+    }
+}

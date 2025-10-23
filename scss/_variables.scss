@@ -1,0 +1,33 @@
+// Bootstrap 5 Variable Overrides
+// Import this file BEFORE importing Bootstrap to override default values
+
+// Typography overrides
+$headings-font-family: var(--gin-font) !default;
+$font-family-base: var(--gin-font) !default;
+
+// Color overrides
+// Override Bootstrap's primary subtle background color
+$primary-bg-subtle: var(--gin-bg-info) !default;
+$modal-header-border-color: var(--gin-border-color) !default;
+$offcanvas-bg: var(--gin-bg-layer) !default;
+
+// $primary: rgb(var(--gin-color-primary-rgb)); !default;
+// $secondary: var(--gin-color-secondary) !default;
+// $secondary: #your-secondary-color !default;
+// $success: #your-success-color !default;
+// $info: #your-info-color !default;
+// $warning: #your-warning-color !default;
+// $danger: #your-danger-color !default;
+
+// Typography overrides
+// $font-family-base: 'Your Font', sans-serif !default;
+// $font-size-base: 1rem !default;
+// $line-height-base: 1.5 !default;
+
+// Spacing overrides
+// $spacer: 1rem !default;
+
+// Border radius overrides
+// $border-radius: 0.375rem !default;
+// $border-radius-sm: 0.25rem !default;
+// $border-radius-lg: 0.5rem !default;
